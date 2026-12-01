@@ -11,7 +11,7 @@
 
 ### 1.1. Тестований об'єкт
 
-`CartService ↔ shop-utils`
+`CartService та shop-utils`
 
 ### 1.2. Сценарій 1 — застосування знижки
 
@@ -42,7 +42,7 @@
 
 ### 2.1. Тестований об'єкт
 
-`ExternalEchoGateway ↔ Postman Echo`
+`ExternalEchoGateway та Postman Echo`
 
 ### 2.2. Сценарій — передавання даних замовлення
 
@@ -77,7 +77,7 @@
 |---|---:|---|
 | Unit-тести `shop-utils` | 15 | 15 Passed |
 | Інтеграція `CartService + calculateDiscount` | 2 | 2 Passed |
-| Система `ExternalEchoGateway ↔ Postman Echo` | 1 | 1 Passed |
+| Система `ExternalEchoGateway та Postman Echo` | 1 | 1 Passed |
 | **Разом** | **18** | **18 Passed** |
 
 ![alt text]({2EB36C8C-9F76-4D16-987E-7D9211E4E142}.png)
